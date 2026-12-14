@@ -53,3 +53,13 @@ rsconnect/
 src/*.o
 src/*.so
 src/*.dll
+
+# Project data & outputs (keep directory placeholders)
+data/raw/*
+data/processed/*
+results/*
+!**/.gitkeep
+
+# Rendered notebooks
+analysis/*.html
+analysis/*_files/
